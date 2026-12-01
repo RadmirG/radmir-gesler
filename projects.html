@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Research and software projects by Radmir Gesler, including AES, PointCloud2Twin and inverse heat conduction.">
+  <title>Projects — Radmir Gesler</title>
+  <link rel="icon" href="assets/studio/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/studio/site.css">
+  <script src="assets/studio/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="brand" href="index.html" aria-label="Radmir Gesler, start page"><span class="monogram" aria-hidden="true">rg.</span>Radmir Gesler</a>
+  <nav aria-label="Main navigation"><a href="index.html">Start page</a> <a href="projects.html" aria-current="page">Projects</a> <a href="arts.html">Arts</a> <a href="resume.html">Resume</a> <a href="contacts.html">Contacts</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<header class="page-head"><p class="kicker"><span class="dash"></span>Engineering &amp; research</p><h1>Projects<em>.</em></h1>
+<p class="intro">I build software for numerical simulation, measured geometry and extended reality. Here are the projects and research behind that work.</p></header>
+<article class="feature-project"><div class="feature-copy"><p class="kicker">Master’s research</p><h2>Inverse heat conduction with PINNs</h2>
+<p>Can temperature data tell us how thermal diffusivity varies across a material? For my master’s thesis, I trained physics-informed neural networks to solve this inverse problem for the heat equation.</p>
+<p class="stack">Python · TensorFlow · DeepXDE</p><a class="button light" href="https://github.com/RadmirG/Master-Arbeit">Master-Arbeit on GitHub</a></div><div class="field"><canvas class="thermal-map" width="640" height="360" aria-hidden="true"></canvas><span class="field-label">Illustrative temperature field</span></div></article>
+<div class="project-list">
+<article id="aes">
+  <p class="kicker">Scientific computing</p>
+  <div><h2>Agentic Engineering System (AES)</h2><p>AES turns a partial differential equation described in words into a finite element simulation. I use LangGraph to coordinate local language models, check the generated code and run it with FEniCS/DOLFINx. The results appear in a web interface.</p>
+    <div class="project-links"><a href="https://github.com/RadmirG/AES">AES on GitHub</a></div>
+  </div>
+  <p class="stack">LangGraph · FEniCS/DOLFINx · MCP · Docker · React · PostgreSQL</p>
+</article>
+<article id="pointcloud2twin">
+  <p class="kicker">Building geometry</p>
+  <div><h2>PointCloud2Twin</h2><p>I extract interior and exterior surfaces from IFC building models so they can be compared with measured point clouds. Each surface keeps its link to the original building element. I prototype the method in Python and implement the framework in C++.</p>
+    <div class="project-links"><a href="https://github.com/RadmirG/pc2twin_py">pc2twin_py (Python)</a> <a href="https://github.com/RadmirG/pc2twin_cpp">pc2twin_cpp (C++)</a> <a href="https://www.bht-berlin.de/3888/article/9631">BHT project page</a> <a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-153-2026">3D GeoInfo paper</a></div>
+  </div>
+  <p class="stack">IfcOpenShell · OpenCascade · Open3D</p>
+</article>
+<article id="udigitdoctor">
+  <p class="kicker">City models</p>
+  <div><h2>UDigitDoctor</h2><p>I’m extending CityDoctor2 with a Java component that checks CityGML models against measured point clouds.</p>
+    <div class="project-links"><a href="https://transfer.hft-stuttgart.de/pages/citydoctor/citydoctorhomepage/de/">CityDoctor2</a></div>
+  </div>
+  <p class="stack">CityGML · Java SE</p>
+</article>
+<article id="inspirer">
+  <p class="kicker">Augmented reality</p>
+  <div><h2>INSPIRER</h2><p>I developed the base augmented reality application in Unity and built its backend with Docker Compose. An NGINX server, PostgreSQL database and REST API support the application.</p>
+    <div class="project-links"><a href="https://projekt.bht-berlin.de/inspirer">INSPIRER project page</a></div>
+  </div>
+  <p class="stack">Unity · C# · Docker Compose</p>
+</article>
+<article id="ventus2">
+  <p class="kicker">Virtual reality</p>
+  <div><h2>VENTUS2</h2><p>I built a C++ library and API for reading STEP files with OpenCascade, then integrated the library into a Unity virtual reality application written in C#.</p>
+    <div class="project-links"><a href="https://www.ifaf-berlin.de/projekte/ventus2/">VENTUS2 project page</a></div>
+  </div>
+  <p class="stack">STEP · OpenCascade · C++ · Unity</p>
+</article>
+</div></main>
+<footer class="wrap footer"><span>Radmir Gesler <span class="separator">/</span> Berlin, Germany</span>
+  <div><a href="https://github.com/RadmirG">GitHub</a><a href="https://www.linkedin.com/in/radmir-gesler-0848a413a/">LinkedIn</a><a href="contacts.html#contact">Contact form</a></div>
+</footer>
+</body></html>
